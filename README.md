@@ -56,7 +56,7 @@ I enjoy combining software engineering with business thinking to create solution
 I work on practical applications focused on business operations, financial management, automation, and digital services.
 
 - Personal Finance Tracker
-- ChurchLedger
+- Agri E-commerce Agriculture platform
 - Fabel – AI-powered Social Calendar
 - Tixora Liberia
 
