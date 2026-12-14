@@ -1,21 +1,89 @@
-<h1 align="center">Hi 👋, I'm Jesses C. Ukaegbu</h1>
-<h3 align="center">A passionate Software Developer from Liberia</h3>
+# Hi, I'm Jesses C. Ukaegbu 👋
 
-- 🔭 I’m currently working as **Freelancer**
+### Software Engineer | Backend & Full-Stack Development | Data Analytics
 
-- 🌱 I’m currently learning **Django, and Python**
+I am a Software Engineer passionate about building practical, scalable digital solutions that solve real-world problems.
 
-- 👯 I’m looking to collaborate on **Any backend project**
+My work focuses on developing web applications, backend systems, APIs, and business solutions that help organizations improve their operations through technology.
 
-- 💬 Ask me about **HTML, CSS, Javascript, Django, C, Python**
+I enjoy combining software engineering with business thinking to create solutions that are not only technically sound but also useful to the people and organizations that depend on them.
 
-- 📫 How to reach me **ukaegbujesses@gmail.com**
+## 🚀 What I Do
 
-- ⚡ Fun fact **I love Jesus and coding, it makes me see the beauty of God's creative ideas in me.**
+- **Backend Development:** Building applications and REST APIs using Python, Django, FastAPI, and Flask.
+- **Frontend Development:** Developing responsive interfaces using React, JavaScript, TypeScript, and Tailwind CSS.
+- **Database Engineering:** Designing and managing relational databases using PostgreSQL and SQL.
+- **Software Integration:** Authentication, payment integrations, and third-party API connections.
+- **Data Analytics:** Exploring data analysis, visualization, and business intelligence.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## 🛠️ Technology Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Languages**
+
+- Python
+- JavaScript
+- TypeScript
+- SQL
+
+**Backend**
+
+- Django
+- Django REST Framework
+- FastAPI
+- Flask
+
+**Frontend**
+
+- React
+- Tailwind CSS
+- HTML5
+- CSS3
+
+**Databases**
+
+- PostgreSQL
+- MySQL
+
+**Tools & Platforms**
+
+- Git
+- GitHub
+- Railway
+- REST APIs
+
+## 💻 Featured Projects
+
+I work on practical applications focused on business operations, financial management, automation, and digital services.
+
+- Personal Finance Tracker
+- ChurchLedger
+- Fabel – AI-powered Social Calendar
+- Tixora Liberia
+
+Detailed project documentation and demonstrations are being organized.
+
+## 📚 Education & Professional Development
+
+- BSc in Information Technology – Software Engineering.
+- Master's studies in International Management.
+- Data Analytics training.
+- Ongoing professional development in cybersecurity.
+
+## 🌱 Current Interests
+
+- Scalable Backend Architecture
+- Software Engineering Best Practices
+- Data Analytics & Business Intelligence
+- Digital Transformation
+- Business Process Automation
+
+## 🤝 Let's Connect
+
+I am interested in collaborating on meaningful software projects, contributing to development teams, and connecting with organizations looking to solve business problems through technology.
+
+- GitHub: [https://github.com/JessesCUkaegbu](https://github.com/JessesCUkaegbu)
+- LinkedIn: [https://www.linkedin.com/in/jesses-c-ukaegbu-98b1bb198/](https://www.linkedin.com/in/jesses-c-ukaegbu-98b1bb198/)
+- Portfolio: pending
+- Email: [ukaegbujesses@gmail.com](mailto\:ukaegbujesses@gmail.com)
+
+*Building technology that solves problems and creates opportunities.*
