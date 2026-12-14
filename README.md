@@ -57,7 +57,7 @@ I work on practical applications focused on business operations, financial manag
 
 - Personal Finance Tracker
 - Agri E-commerce Agriculture platform
-- Fabel – AI-powered Social Calendar
+- BULS Student Union Platform
 - Tixora Liberia
 
 Detailed project documentation and demonstrations are being organized.
