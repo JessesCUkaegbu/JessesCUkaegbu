@@ -2,7 +2,7 @@
 
 ### Software Engineer | Backend & Full-Stack Development | Data Analytics
 
-I am a Software Engineer passionate about building practical, scalable digital solutions that solve real-world problems.
+I build practical software solutions that help businesses improve operations, automate processes, and deliver better digital experiences
 
 My work focuses on developing web applications, backend systems, APIs, and business solutions that help organizations improve their operations through technology.
 
